@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Dual-Route Deck",
+    "cn": "一套数据源，同步产出离线交互 HTML 与原生可编辑 PPTX",
+    "note": "欢迎使用 Dual-Route Academic Deck 开源模板。本演示展示了如何用一套结构化源码，同时维护交互式网页幻灯片和可编辑的 PowerPoint 讲义。\n\n转场：先看看这套模板的整体结构与双路线设计。",
+    "en": "Welcome to Dual-Route Academic Deck. This template builds an offline interactive HTML presentation and an editable PowerPoint file from a single Python source."
+  },
+  {
+    "title": "单一数据源与双路线设计",
+    "cn": "同一套内容支持完整展开与限时精简两种演讲节奏。",
+    "note": "在实际汇报中，往往既有完整答辩版需求，也有 5–10 分钟精简版需求。通过配置 SHORT_ROUTE 数组，可以避免维护两份割裂的文稿。\n\n转场：接下来演示学术汇报中最常用的英文原文分步带读页面。",
+    "en": "By defining a short route in code, presenters can switch cleanly between a full deep-dive and a time-boxed talk without maintaining duplicate decks."
+  },
+  {
+    "title": "原文分步带读组件",
+    "cn": "键盘左右键按序聚焦句法短语，同步更新底部解析。",
+    "note": "这一页演示了原文带读组件。在 HTML 放映时，按右方向键会先依次高亮四个短语，全部讲完后自动进入下一页。\n\n转场：读完例句后，我们看三栏术语词卡组件。",
+    "en": "This close-reading slide highlights four grammatical structures one step at a time using standard arrow keys before advancing to the next slide."
+  },
+  {
+    "title": "四层术语词卡组件",
+    "cn": "英文术语、中文释义、高频搭配与语境例句一目了然。",
+    "note": "词卡组件将术语、中文含义、常见搭配和完整例句分成四层排版，既适合专业英语教学，也适合技术概念科普。\n\n转场：下面看交互式闭环流程图组件。",
+    "en": "Each vocabulary card layers the term, translation, domain collocation, and an in-context example sentence for crisp classroom delivery."
+  },
+  {
+    "title": "交互式系统闭环图",
+    "cn": "支持手动步进、一键自动播放一轮与重置讲解。",
+    "note": "流程闭环图在静态状态下依然完整可读；放映时按右键或点击“播放一轮”，会沿矢量路径逐段点亮因果流向。\n\n转场：再看一个带滑块的参数扰动与校准示意实验。",
+    "en": "The closed-loop diagram remains completely readable at rest and animates causal signal paths step by step during live delivery."
+  },
+  {
+    "title": "参数扰动与校准实验",
+    "cn": "拖动滑块观察误差偏离，点击校准演示误差收敛。",
+    "note": "对于需要解释数学直觉或工程误差的页面，内嵌离线 D3 曲线组件可以让听众当场看到参数变化的效果。\n\n转场：接着看可切换统计视图的数据柱状图。",
+    "en": "An offline D3 curve lets the presenter adjust disturbance amplitude live and toggle calibration on stage."
+  },
+  {
+    "title": "双视图交互对比图表",
+    "cn": "一键在“原始计数”与“百分比”之间平滑切换。",
+    "note": "图表页同时支持按绝对次数和按百分比两种视角切换，右侧点阵条直观展示总样本分布。\n\n转场：最后做个简短总结。",
+    "en": "The results view toggles cleanly between raw counts and percentages while summarizing all 30 trials in a compact unit strip."
+  },
+  {
+    "title": "模板核心优势与快速开始",
+    "cn": "修改 src/deck_data.py，一行命令重新生成全部交付物。",
+    "note": "以上就是 Dual-Route Academic Deck 的全部核心组件演示。直接编辑 src/deck_data.py 即可快速套用到你自己的学术汇报或课程演讲中。",
+    "en": "Edit src/deck_data.py and run the build scripts to regenerate the offline HTML deck, native PowerPoint files, and bilingual notes in one pass."
+  }
+]
