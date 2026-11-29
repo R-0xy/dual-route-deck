@@ -1,4 +1,4 @@
-# Dual-Route Academic Deck
+# Dual-Route Academic Deck · 双路线学术演示构建模板
 
 一套面向学术汇报、技术分享与双语课堂的**单一数据源（Single Source of Truth）演示构建模板**：只需在 `src/deck_data.py` 维护一次内容，即可同步产出：
 
