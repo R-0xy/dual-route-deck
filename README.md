@@ -1,5 +1,17 @@
 # Dual-Route Academic Deck · 双路线学术演示构建模板
 
+[![Latest Release](https://img.shields.io/badge/Latest-Release-236b50)](https://github.com/R-0xy/dual-route-deck/releases/latest) ![Python + JavaScript](https://img.shields.io/badge/Language-Python%20%2B%20JavaScript-28629a) [![MIT License](https://img.shields.io/badge/License-MIT-555555)](LICENSE)
+
+## Quick Start · 快速开始
+
+[Source archives · 下载源码](https://github.com/R-0xy/dual-route-deck/releases/latest)
+
+After extracting the source ZIP, open [dist/demo-deck.html](dist/demo-deck.html) in a browser. Use → to advance and N to view the speaker notes. Edit [src/deck_data.py](src/deck_data.py) to change the content for both routes.
+
+解压源码后双击 `dist/demo-deck.html`，按 → 推进、N 查看讲稿。也可以直接打开 [8 页完整版](dist/demo-deck-full.pptx) 或 [4 页精简版](dist/demo-deck-short.pptx)。
+
+---
+
 一套面向学术汇报、技术分享与双语课堂的**单一数据源（Single Source of Truth）演示构建模板**：只需在 `src/deck_data.py` 维护一次内容，即可同步产出：
 
 - **单文件零外网依赖 HTML 交互演示**（双击即放，支持键盘步进、双路线切换、原文高亮带读、交互图表与在线编辑导出）
